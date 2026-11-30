@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-29T20:02:15.168002+00:00",
+  "timestamp": "2026-11-30T02:29:43.722872+00:00",
   "asset": "SOL",
   "asset_label": "Solana",
   "ticker": "SOL",
   "category": "crypto",
-  "composite": -42.9,
+  "composite": -34.1,
   "zone": "FEAR",
   "scores": {
-    "fear_greed": -78,
+    "fear_greed": -62,
     "reddit": 0.0
   },
   "weights": {
