@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-04T19:37:40.771485+00:00",
+  "timestamp": "2026-12-05T02:18:01.356529+00:00",
   "asset": "ETH",
   "asset_label": "Ethereum",
   "ticker": "ETH",
   "category": "crypto",
-  "composite": -48.4,
+  "composite": -45.1,
   "zone": "FEAR",
   "scores": {
-    "fear_greed": -88,
+    "fear_greed": -82,
     "reddit": 0.0
   },
   "weights": {
