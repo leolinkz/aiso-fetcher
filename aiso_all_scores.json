@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T15:43:01.811123+00:00",
+  "generated_at": "2026-12-19T19:35:28.553473+00:00",
   "count": 14,
   "assets": {
     "BTC": {
-      "timestamp": "2026-12-19T15:42:42.949841+00:00",
+      "timestamp": "2026-12-19T19:35:08.847587+00:00",
       "asset": "BTC",
       "asset_label": "Bitcoin",
       "ticker": "BTC",
@@ -19,7 +19,7 @@
       }
     },
     "ETH": {
-      "timestamp": "2026-12-19T15:42:44.341254+00:00",
+      "timestamp": "2026-12-19T19:35:10.483974+00:00",
       "asset": "ETH",
       "asset_label": "Ethereum",
       "ticker": "ETH",
@@ -35,7 +35,7 @@
       }
     },
     "SOL": {
-      "timestamp": "2026-12-19T15:42:45.736674+00:00",
+      "timestamp": "2026-12-19T19:35:11.894897+00:00",
       "asset": "SOL",
       "asset_label": "Solana",
       "ticker": "SOL",
@@ -51,7 +51,7 @@
       }
     },
     "SPY": {
-      "timestamp": "2026-12-19T15:42:47.235436+00:00",
+      "timestamp": "2026-12-19T19:35:13.507624+00:00",
       "asset": "SPY",
       "asset_label": "S&P 500",
       "ticker": "SPY",
@@ -64,7 +64,7 @@
       "weights": {}
     },
     "QQQ": {
-      "timestamp": "2026-12-19T15:42:48.550246+00:00",
+      "timestamp": "2026-12-19T19:35:14.981018+00:00",
       "asset": "QQQ",
       "asset_label": "Nasdaq 100",
       "ticker": "QQQ",
@@ -77,7 +77,7 @@
       "weights": {}
     },
     "NVDA": {
-      "timestamp": "2026-12-19T15:42:50.109542+00:00",
+      "timestamp": "2026-12-19T19:35:16.419894+00:00",
       "asset": "NVDA",
       "asset_label": "Nvidia",
       "ticker": "NVDA",
@@ -90,7 +90,7 @@
       "weights": {}
     },
     "TSLA": {
-      "timestamp": "2026-12-19T15:42:51.481242+00:00",
+      "timestamp": "2026-12-19T19:35:17.920142+00:00",
       "asset": "TSLA",
       "asset_label": "Tesla",
       "ticker": "TSLA",
@@ -103,7 +103,7 @@
       "weights": {}
     },
     "MSTR": {
-      "timestamp": "2026-12-19T15:42:52.887330+00:00",
+      "timestamp": "2026-12-19T19:35:19.354215+00:00",
       "asset": "MSTR",
       "asset_label": "MicroStrategy",
       "ticker": "MSTR",
@@ -116,7 +116,7 @@
       "weights": {}
     },
     "GOLD": {
-      "timestamp": "2026-12-19T15:42:54.169559+00:00",
+      "timestamp": "2026-12-19T19:35:20.684592+00:00",
       "asset": "GOLD",
       "asset_label": "Gold",
       "ticker": "XAU",
@@ -129,7 +129,7 @@
       "weights": {}
     },
     "SILVER": {
-      "timestamp": "2026-12-19T15:42:55.469405+00:00",
+      "timestamp": "2026-12-19T19:35:22.026021+00:00",
       "asset": "SILVER",
       "asset_label": "Silver",
       "ticker": "XAG",
@@ -142,7 +142,7 @@
       "weights": {}
     },
     "OIL": {
-      "timestamp": "2026-12-19T15:42:56.746037+00:00",
+      "timestamp": "2026-12-19T19:35:23.356994+00:00",
       "asset": "OIL",
       "asset_label": "Crude Oil",
       "ticker": "WTI",
@@ -155,7 +155,7 @@
       "weights": {}
     },
     "EURUSD": {
-      "timestamp": "2026-12-19T15:42:58.014968+00:00",
+      "timestamp": "2026-12-19T19:35:24.706344+00:00",
       "asset": "EURUSD",
       "asset_label": "EUR / USD",
       "ticker": "EUR",
@@ -168,7 +168,7 @@
       "weights": {}
     },
     "GBPUSD": {
-      "timestamp": "2026-12-19T15:42:59.325620+00:00",
+      "timestamp": "2026-12-19T19:35:26.031734+00:00",
       "asset": "GBPUSD",
       "asset_label": "GBP / USD",
       "ticker": "GBP",
@@ -181,7 +181,7 @@
       "weights": {}
     },
     "USDJPY": {
-      "timestamp": "2026-12-19T15:43:00.610716+00:00",
+      "timestamp": "2026-12-19T19:35:27.353178+00:00",
       "asset": "USDJPY",
       "asset_label": "USD / JPY",
       "ticker": "JPY",
