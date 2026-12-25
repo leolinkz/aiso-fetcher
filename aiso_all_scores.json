@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T23:57:36.907569+00:00",
+  "generated_at": "2026-12-25T05:31:43.650278+00:00",
   "count": 14,
   "assets": {
     "BTC": {
-      "timestamp": "2026-12-24T23:57:19.047122+00:00",
+      "timestamp": "2026-12-25T05:31:24.070161+00:00",
       "asset": "BTC",
       "asset_label": "Bitcoin",
       "ticker": "BTC",
       "category": "crypto",
-      "composite": -40.7,
+      "composite": -38.5,
       "zone": "FEAR",
       "scores": {
-        "fear_greed": -74,
+        "fear_greed": -70,
         "reddit": 0.0
       },
       "weights": {
@@ -19,15 +19,15 @@
       }
     },
     "ETH": {
-      "timestamp": "2026-12-24T23:57:20.368362+00:00",
+      "timestamp": "2026-12-25T05:31:25.652041+00:00",
       "asset": "ETH",
       "asset_label": "Ethereum",
       "ticker": "ETH",
       "category": "crypto",
-      "composite": -40.7,
+      "composite": -38.5,
       "zone": "FEAR",
       "scores": {
-        "fear_greed": -74,
+        "fear_greed": -70,
         "reddit": 0.0
       },
       "weights": {
@@ -35,15 +35,15 @@
       }
     },
     "SOL": {
-      "timestamp": "2026-12-24T23:57:21.669936+00:00",
+      "timestamp": "2026-12-25T05:31:27.194059+00:00",
       "asset": "SOL",
       "asset_label": "Solana",
       "ticker": "SOL",
       "category": "crypto",
-      "composite": -40.7,
+      "composite": -38.5,
       "zone": "FEAR",
       "scores": {
-        "fear_greed": -74,
+        "fear_greed": -70,
         "reddit": 0.0
       },
       "weights": {
@@ -51,7 +51,7 @@
       }
     },
     "SPY": {
-      "timestamp": "2026-12-24T23:57:22.988825+00:00",
+      "timestamp": "2026-12-25T05:31:28.625977+00:00",
       "asset": "SPY",
       "asset_label": "S&P 500",
       "ticker": "SPY",
@@ -64,7 +64,7 @@
       "weights": {}
     },
     "QQQ": {
-      "timestamp": "2026-12-24T23:57:24.267729+00:00",
+      "timestamp": "2026-12-25T05:31:30.014846+00:00",
       "asset": "QQQ",
       "asset_label": "Nasdaq 100",
       "ticker": "QQQ",
@@ -77,7 +77,7 @@
       "weights": {}
     },
     "NVDA": {
-      "timestamp": "2026-12-24T23:57:25.547311+00:00",
+      "timestamp": "2026-12-25T05:31:31.613896+00:00",
       "asset": "NVDA",
       "asset_label": "Nvidia",
       "ticker": "NVDA",
@@ -90,7 +90,7 @@
       "weights": {}
     },
     "TSLA": {
-      "timestamp": "2026-12-24T23:57:26.822600+00:00",
+      "timestamp": "2026-12-25T05:31:32.993473+00:00",
       "asset": "TSLA",
       "asset_label": "Tesla",
       "ticker": "TSLA",
@@ -103,7 +103,7 @@
       "weights": {}
     },
     "MSTR": {
-      "timestamp": "2026-12-24T23:57:28.123916+00:00",
+      "timestamp": "2026-12-25T05:31:34.389772+00:00",
       "asset": "MSTR",
       "asset_label": "MicroStrategy",
       "ticker": "MSTR",
@@ -116,7 +116,7 @@
       "weights": {}
     },
     "GOLD": {
-      "timestamp": "2026-12-24T23:57:29.388696+00:00",
+      "timestamp": "2026-12-25T05:31:35.732513+00:00",
       "asset": "GOLD",
       "asset_label": "Gold",
       "ticker": "XAU",
@@ -129,7 +129,7 @@
       "weights": {}
     },
     "SILVER": {
-      "timestamp": "2026-12-24T23:57:30.651977+00:00",
+      "timestamp": "2026-12-25T05:31:37.077430+00:00",
       "asset": "SILVER",
       "asset_label": "Silver",
       "ticker": "XAG",
@@ -142,7 +142,7 @@
       "weights": {}
     },
     "OIL": {
-      "timestamp": "2026-12-24T23:57:31.912296+00:00",
+      "timestamp": "2026-12-25T05:31:38.418978+00:00",
       "asset": "OIL",
       "asset_label": "Crude Oil",
       "ticker": "WTI",
@@ -155,7 +155,7 @@
       "weights": {}
     },
     "EURUSD": {
-      "timestamp": "2026-12-24T23:57:33.172611+00:00",
+      "timestamp": "2026-12-25T05:31:39.762839+00:00",
       "asset": "EURUSD",
       "asset_label": "EUR / USD",
       "ticker": "EUR",
@@ -168,7 +168,7 @@
       "weights": {}
     },
     "GBPUSD": {
-      "timestamp": "2026-12-24T23:57:34.433207+00:00",
+      "timestamp": "2026-12-25T05:31:41.104927+00:00",
       "asset": "GBPUSD",
       "asset_label": "GBP / USD",
       "ticker": "GBP",
@@ -181,7 +181,7 @@
       "weights": {}
     },
     "USDJPY": {
-      "timestamp": "2026-12-24T23:57:35.707261+00:00",
+      "timestamp": "2026-12-25T05:31:42.449910+00:00",
       "asset": "USDJPY",
       "asset_label": "USD / JPY",
       "ticker": "JPY",
