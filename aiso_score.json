@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T22:34:39.571352+00:00",
+  "timestamp": "2027-01-02T03:08:13.420614+00:00",
   "asset": "BTC",
   "asset_label": "Bitcoin",
   "ticker": "BTC",
   "category": "crypto",
-  "composite": -34.1,
+  "composite": -41.8,
   "zone": "FEAR",
   "scores": {
-    "fear_greed": -62,
+    "fear_greed": -76,
     "reddit": 0.0
   },
   "weights": {
